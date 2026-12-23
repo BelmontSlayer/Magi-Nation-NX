@@ -42,7 +42,7 @@ Taken on a Nintendo Switch 2 with version 1.0.0.
   <tr>
     <td><a href="docs/images/v1/06_SCENE4.jpg"><img src="docs/images/v1/06_SCENE4.jpg" width="280" alt=""></a></td>
     <td><a href="docs/images/v1/07_SCENE5.jpg"><img src="docs/images/v1/07_SCENE5.jpg" width="280" alt=""></a></td>
-    <td><a href="docs/images/v1/08_SCENE6.JPG"><img src="docs/images/v1/08_SCENE6.jpg" width="280" alt=""></a></td>
+    <td><a href="docs/images/v1/08_SCENE6.jpg"><img src="docs/images/v1/08_SCENE6.jpg" width="280" alt=""></a></td>
   </tr>
   <tr>
     <td align="center"></td>
