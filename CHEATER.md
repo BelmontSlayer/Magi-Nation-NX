@@ -1,0 +1,1 @@
+Open the settings menu with L+R, move down to the greyed out debug menu and the enter the Konami code.
