@@ -59,24 +59,28 @@ Taken on a Nintendo Switch 2 with version 1.0.0.
 
 ## Install
 
-1. Download the release ZIP from the [Releases page](https://github.com/BelmontSlayer/Magi-Nation-NX/releases/latest) and choose NX1 for Switch or NX2 for Switch 2.
-2. Copy its `switch` folder to the root of your SD card.
-3. Put your legal backup as either a .gbc or .zip in `sdmc:/switch/MAGI-NATION-NX/` or `MAGI-NATION-NX2/`.
-4. Start the port by holding **R** on a game title in the HOME menu, not from the Album.
+Download the release ZIP from the [Releases page](https://github.com/BelmontSlayer/Magi-Nation-NX/releases/latest) and choose NX1 for Switch or NX2 for Switch 2.
+
+Copy its `switch` folder to the root of your SD card.
+
+Put your legal backup as either a .gbc or .zip in `sdmc:/switch/MAGI-NATION-NX/` or `MAGI-NATION-NX2/`.
+
+Start the port by holding **R** on a game title in the HOME menu, not from the Album.
 
 ## FAQ
-- There is no paid support, and nothing to buy
-- User must provide their own legally obtained backup to play the game, all other code developed by BelmontSlayer
+There is no paid support, and nothing to buy
+
+User must provide their own legally obtained backup to play the game, all other code developed by BelmontSlayer
 
 ## Development
 
-- This port was made by one developer [BelmontSlayer](https://gbatemp.net/members/belmontslayer.39479/) working together with Claude.
+This port was made by one developer [BelmontSlayer](https://gbatemp.net/members/belmontslayer.39479/) working together with Claude.
 
-- Claude (Anthropic, through Claude Code): most of the Switch port's code, every build and its verification.
+Claude (Anthropic, through Claude Code): most of the Switch port's code, every build and its verification.
 
 ## License
 
-- No license or source is provided.
+No license or source is provided.
 
 *Unofficial fan project. Not affiliated with Nintendo. Requires your own copy of the game.*
 
