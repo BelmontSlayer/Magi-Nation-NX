@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Magi Nation NX — Magi Nation (GBC) for Switch 1&2</h1>
 
-  <p><b>A native Nintendo Switch 1&2 build of Magi Nation for Game Boy Color</b>
+  <p><b>A native Nintendo Switch 1&2 port of Magi Nation for Game Boy Color</b>
   </p>
 </div>
 
@@ -62,7 +62,7 @@ Put your legal backup as either a .gbc or .zip in `sdmc:/switch/MAGI-NATION-NX/`
 Start the port by holding **R** on a game title in the HOME menu, not from the Album.
 
 ## FAQ
-There is no paid support, and nothing to buy
+There is no paid support and nothing to buy
 
 User must provide their own legally obtained backup to play the game, all other code developed by BelmontSlayer
 
