@@ -22,7 +22,7 @@ Taken on a Nintendo Switch 2 with version 1.0.0.
   <tr>
     <td><a href="docs/images/v1/00_TITLE.jpg"><img src="docs/images/v1/00_TITLE.jpg" width="280" alt=""></a></td>
     <td><a href="docs/images/v1/02_BATTLE.jpg"><img src="docs/images/v1/02_BATTLE.jpg" width="280" alt=""></a></td>
-    <td><a href="docs/images/v1/03_ATTACK.jpg"><img src="docs/images/v1/03_ATTACK.jpg" width="280" alt=""></a></td>
+    <td><a href="docs/images/v1/05_SCENE1.jpg"><img src="docs/images/v1/05_SCENE1.jpg" width="280" alt=""></a></td>
   </tr>
   <tr>
     <td align="center"></td>
@@ -31,29 +31,23 @@ Taken on a Nintendo Switch 2 with version 1.0.0.
   </tr>
   <tr>
     <td><a href="docs/images/v1/04_SCENE2.jpg"><img src="docs/images/v1/04_SCENE2.jpg" width="280" alt=""></a></td>
-    <td><a href="docs/images/v1/05_SCENE1.jpg"><img src="docs/images/v1/05_SCENE1.jpg" width="280" alt=""></a></td>
     <td><a href="docs/images/v1/05_SCENE3.jpg"><img src="docs/images/v1/05_SCENE3.jpg" width="280" alt=""></a></td>
-  </tr>
-  <tr>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-  </tr>
-  <tr>
     <td><a href="docs/images/v1/06_SCENE4.jpg"><img src="docs/images/v1/06_SCENE4.jpg" width="280" alt=""></a></td>
+  </tr>
+  <tr>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
     <td><a href="docs/images/v1/07_SCENE5.jpg"><img src="docs/images/v1/07_SCENE5.jpg" width="280" alt=""></a></td>
     <td><a href="docs/images/v1/08_SCENE6.jpg"><img src="docs/images/v1/08_SCENE6.jpg" width="280" alt=""></a></td>
+    <td><a href="docs/images/v1/09_SCENE7.jpg"><img src="docs/images/v1/09_SCENE7.jpg" width="280" alt=""></a></td>
   </tr>
   <tr>
     <td align="center"></td>
     <td align="center"></td>
     <td align="center"></td>
-  </tr>
-  <tr>
-    <td colspan="3" align="center"><a href="docs/images/v1/09_SCENE7.jpg"><img src="docs/images/v1/09_SCENE7.jpg" width="280" alt=""></a></td>
-  </tr>
-  <tr>
-    <td colspan="3" align="center"></td>
   </tr>
 </table>
 
